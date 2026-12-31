@@ -1,6 +1,6 @@
 module github.com/zmoog/classeviva
 
-go 1.23.0
+go 1.25.0
 
 require (
 	github.com/jedib0t/go-pretty/v6 v6.8.3
@@ -31,6 +31,6 @@ require (
 	github.com/stretchr/objx v0.5.3 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
 	golang.org/x/sys v0.32.0 // indirect
-	golang.org/x/text v0.22.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
